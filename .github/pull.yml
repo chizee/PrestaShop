@@ -1,0 +1,6 @@
+version: "1"
+rules:
+  - base: develop
+    upstream: PrestaShop:develop
+    mergeMethod: hardreset
+    mergeUnstable: true
